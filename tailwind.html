@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task 4 - Tailwind CSS Card Layout</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-slate-100 py-8 px-4">
+  
+  <div class="max-w-6xl mx-auto">
+    <h2 class="text-3xl font-bold text-center text-slate-800 mb-6">Product Cards</h2>
+    
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+      
+      <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition duration-300 flex flex-col">
+        <img src="C:\Users\chloe\codeee\WEB DESIGN CODES 1YR3TRM\Activity 2\red tulip + daisy.jpg" alt="Red Tulips + Daisies" class="red tulip + daisy w-full h-48 object-cover">
+        <div class="p-5 flex flex-col flex-grow">
+          <h3 class="text-xl font-bold text-gray-800">Red Tulips + Daisies</h3>
+          <p class="text-gray-500 mt-2 text-sm leading-relaxed">Beautiful arrangement of red tulips and white daisies, perfect for any occasion.</p>
+          <div class="mt-4">
+            <button class="bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 px-5 rounded-full text-sm transition cursor-pointer">Buy Now →</button>
+          </div>
+        </div>
+      </div>
+      
+      <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition duration-300 flex flex-col">
+        <img src="C:\Users\chloe\codeee\WEB DESIGN CODES 1YR3TRM\Activity 2\white roses.png" alt="white roses" class="w-full h-48 object-cover">
+        <div class="p-5 flex flex-col flex-grow">
+          <h3 class="text-xl font-bold text-gray-800">White Roses</h3>
+          <p class="text-gray-500 mt-2 text-sm leading-relaxed">Elegant and timeless, these white roses symbolize purity and grace.</p>
+          <div class="mt-4">
+            <button class="bg-green-600 hover:bg-green-700 text-white font-medium py-2 px-5 rounded-full text-sm transition cursor-pointer">Learn More</button>
+          </div>
+        </div>
+      </div>
+      
+      <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition duration-300 flex flex-col">
+        <img src="C:\Users\chloe\codeee\WEB DESIGN CODES 1YR3TRM\Activity 2\roses + carnation.jpg" alt="Roses + Carnation" class="w-full h-48 object-cover">
+        <div class="p-5 flex flex-col flex-grow">
+          <h3 class="text-xl font-bold text-gray-800">Roses + Carnation</h3>
+          <p class="text-gray-500 mt-2 text-sm leading-relaxed">Elegant bouquet of red roses and white carnations, ideal for romantic gestures.</p>
+          <div class="mt-4">
+            <button class="bg-purple-600 hover:bg-purple-700 text-white font-medium py-2 px-5 rounded-full text-sm transition cursor-pointer">Buy Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

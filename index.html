@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>School Planner</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <div class="logo">
+        <i class="fa-solid fa-book-open"></i> School Planner
+      </div>
+      <div class="header-right">
+        <span class="semester">Semester 3 — AY 2025–2026</span>
+        <div class="avatar">CM</div>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+
+    <nav>
+      <p class="nav-label">WORKSPACE</p>
+      <a href="#" class="active"><i class="fa-solid fa-house"></i> Home</a>
+      <a href="#"><i class="fa-solid fa-list-check"></i> All Tasks</a>
+      <a href="#"><i class="fa-solid fa-calendar-days"></i> Schedule</a>
+      <a href="#"><i class="fa-solid fa-folder"></i> Subjects</a>
+
+      <p class="nav-label">SUBJECTS</p>
+      <a href="#"><i class="fa-solid fa-square-root-variable"></i> ART APP</a>
+      <a href="#"><i class="fa-solid fa-flask"></i> DATA STRUCT </a>
+      <a href="#"><i class="fa-solid fa-book"></i> WEB DESIGN</a>
+      <a href="#"><i class="fa-solid fa-landmark"></i> CONTEMP</a>
+      <a href="#"><i class="fa-solid fa-comment"></i> PROF DEV</a>
+
+      <p class="nav-label">OTHER</p>
+      <a href="#"><i class="fa-solid fa-gear"></i> Settings</a>
+    </nav>
+
+    <main>
+
+      <div class="page-title">
+        <h1><i class="fa-solid fa-house"></i> Home</h1>
+        <p>Here's what's going on this week.</p>
+      </div>
+
+      <div class="summary-cards">
+        <div class="card">
+          <div class="card-label"><i class="fa-solid fa-clock"></i> Due Today</div>
+          <div class="card-number">2</div>
+        </div>
+        <div class="card">
+          <div class="card-label"><i class="fa-solid fa-calendar"></i> Upcoming</div>
+          <div class="card-number">1</div>
+        </div>
+        <div class="card">
+          <div class="card-label"><i class="fa-solid fa-circle-check"></i> Completed</div>
+          <div class="card-number">1</div>
+        </div>
+        <div class="card">
+          <div class="card-label"><i class="fa-solid fa-triangle-exclamation"></i> Overdue</div>
+          <div class="card-number red">1</div>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2><i class="fa-solid fa-list-check"></i> Tasks</h2>
+
+        <table>
+          <thead>
+            <tr>
+              <th></th>
+              <th>Task</th>
+              <th>Subject</th>
+              <th>Due Date</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td input type="checkbox">
+              <td>immersion reflection paper</td>
+              <td>NSTP</td>
+              <td>June 11</td>
+              <td><span class="badge today">Due Today</span></td>
+            </tr>
+            <tr>
+              <td input type="checkbox">
+              <td>Essay draft #2</td>
+              <td>English</td>
+              <td>June 11</td>
+              <td><span class="badge today">Due Today</span></td>
+            </tr>
+            <tr>
+              <td input type="checkbox">
+              <td>Problem set 7</td>
+              <td>APPLIED STAT</td>
+              <td>June 11</td>
+              <td><span class="badge overdue">Overdue</span></td>
+            </tr>
+            <tr>
+              <td input type="checkbox">
+              <td>Study for quiz</td>
+              <td></i> DATA STRUCT</td>
+              <td>June 13</td>
+              <td><span class="badge upcoming">Upcoming</span></td>
+            </tr>
+            <tr>
+              <td input type="checkbox" checked>
+              <td class="done-task">notes</td>
+              <td>DATA STRUCT</td>
+              <td>June 9</td>
+              <td><span class="badge done">Done</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="section">
+        <h2><i class="fa-solid fa-note-sticky"></i> Quick Notes</h2>
+        <div class="notes-grid">
+          <div class="note">
+            <div class="note-title">
+               APPLIED STAT
+            </div>
+            <p>Review formulas for quadratic equations before Friday's long test.</p>
+          </div>
+          <div class="note">
+            <div class="note-title">
+               ART APP
+            </div>
+            <p>Bring art materials on thursday.</p>
+          </div>
+        </div>
+      </div>
+
+    </main>
+
+  </div>
+
+  <footer>
+    <p>Chloe Morante &copy; 2026 &nbsp;|&nbsp; Task 1 Responsive Web Design</p>
+  </footer>
+
+</body>
+</html>

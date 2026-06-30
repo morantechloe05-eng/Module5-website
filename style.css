@@ -1,0 +1,416 @@
+/* reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f7f7f5;
+  color: #333;
+  font-size: 15px;
+}
+
+/* HEADER */
+header {
+  background-color: white;
+  border-bottom: 1px solid #e0e0e0;
+  padding: 12px 24px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 18px;
+  font-weight: bold;
+  color: #1a1a1a;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo i {
+  color: #6c63ff;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.semester {
+  font-size: 13px;
+  color: #888;
+}
+
+.avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: #6c63ff;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+/* LAYOUT */
+.layout {
+  display: flex;
+  min-height: calc(100vh - 112px);
+}
+
+/* NAV SIDEBAR */
+nav {
+  width: 220px;
+  min-width: 220px;
+  background-color: #f1f1ef;
+  border-right: 1px solid #e0e0e0;
+  padding: 20px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.nav-label {
+  font-size: 11px;
+  color: #999;
+  letter-spacing: 0.08em;
+  margin-top: 16px;
+  margin-bottom: 4px;
+  padding-left: 8px;
+}
+
+nav a {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 7px 10px;
+  border-radius: 5px;
+  color: #444;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+nav a i {
+  width: 16px;
+  text-align: center;
+  font-size: 13px;
+  color: #888;
+}
+
+nav a:hover {
+  background-color: #e5e5e3;
+}
+
+nav a.active {
+  background-color: #e5e5e3;
+  font-weight: bold;
+  color: #1a1a1a;
+}
+
+nav a.active i {
+  color: #6c63ff;
+}
+
+/* MAIN */
+main {
+  flex: 1;
+  padding: 36px 40px;
+  overflow-x: auto;
+}
+
+.page-title {
+  margin-bottom: 28px;
+}
+
+.page-title h1 {
+  font-size: 26px;
+  color: #1a1a1a;
+  margin-bottom: 4px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.page-title h1 i {
+  color: #6c63ff;
+  font-size: 22px;
+}
+
+.page-title p {
+  color: #888;
+  font-size: 14px;
+}
+
+/* SUMMARY CARDS */
+.summary-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-bottom: 28px;
+}
+
+.card {
+  background-color: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 18px;
+}
+
+.card-label {
+  font-size: 12px;
+  color: #888;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.card-number {
+  font-size: 32px;
+  font-weight: bold;
+  color: #1a1a1a;
+}
+
+.card-number.red {
+  color: #e03e3e;
+}
+
+/* SECTIONS */
+.section {
+  background-color: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.section h2 {
+  font-size: 15px;
+  margin-bottom: 18px;
+  color: #1a1a1a;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.section h2 i {
+  color: #6c63ff;
+}
+
+/* TABLE */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+thead tr {
+  border-bottom: 1px solid #e0e0e0;
+}
+
+th {
+  text-align: left;
+  padding: 8px 12px;
+  font-size: 11px;
+  color: #999;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: normal;
+}
+
+td {
+  padding: 10px 12px;
+  border-bottom: 1px solid #f0f0f0;
+  color: #333;
+}
+
+tr:last-child td {
+  border-bottom: none;
+}
+
+.done-task {
+  text-decoration: line-through;
+  color: #bbb;
+}
+
+/* Subject icons in table */
+.subject-icon {
+  margin-right: 5px;
+  font-size: 12px;
+}
+
+.subject-icon.math    { color: #4a90d9; }
+.subject-icon.science { color: #3aaa6e; }
+.subject-icon.english { color: #e6a817; }
+.subject-icon.history { color: #e05c5c; }
+.subject-icon.filipino { color: #9b59b6; }
+
+/* BADGES */
+.badge {
+  font-size: 11px;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+.badge.today    { background-color: #fff3cd; color: #856404; }
+.badge.overdue  { background-color: #fde8e8; color: #e03e3e; }
+.badge.upcoming { background-color: #e8f0fe; color: #3a5fc8; }
+.badge.done     { background-color: #e6f4ea; color: #2d7a3a; }
+
+/* NOTES */
+.notes-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.note {
+  background-color: #f7f7f5;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  padding: 14px;
+}
+
+.note-title {
+  font-weight: bold;
+  font-size: 13px;
+  margin-bottom: 8px;
+  color: #1a1a1a;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.note p {
+  font-size: 13px;
+  color: #666;
+  line-height: 1.6;
+}
+
+/* FOOTER */
+footer {
+  background-color: white;
+  border-top: 1px solid #e0e0e0;
+  text-align: center;
+  padding: 16px;
+  font-size: 13px;
+  color: #999;
+}
+
+footer i {
+  color: #6c63ff;
+}
+
+/* TABLET (max 900px) */
+@media (max-width: 900px) {
+  nav {
+    width: 52px;
+    min-width: 52px;
+    padding: 16px 8px;
+    align-items: center;
+  }
+
+  nav a span,
+  nav a {
+    justify-content: center;
+  }
+
+  nav a {
+    font-size: 0;
+    padding: 8px;
+    justify-content: center;
+  }
+
+  nav a i {
+    font-size: 15px;
+    width: auto;
+    color: #666;
+    margin: 0;
+  }
+
+  nav a.active i {
+    color: #6c63ff;
+  }
+
+  .nav-label {
+    display: none;
+  }
+
+  main {
+    padding: 24px 20px;
+  }
+
+  .summary-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .notes-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .semester {
+    display: none;
+  }
+}
+
+/* MOBILE (max 600px) */
+@media (max-width: 600px) {
+  .layout {
+    flex-direction: column;
+  }
+
+  nav {
+    width: 100%;
+    min-width: unset;
+    flex-direction: row;
+    flex-wrap: wrap;
+    border-right: none;
+    border-bottom: 1px solid #e0e0e0;
+    padding: 8px;
+    gap: 2px;
+    align-items: flex-start;
+  }
+
+  nav a {
+    font-size: 12px;
+    padding: 6px 10px;
+    gap: 6px;
+  }
+
+  nav a i {
+    font-size: 13px;
+  }
+
+  main {
+    padding: 20px 14px;
+  }
+
+  .summary-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .notes-grid {
+    grid-template-columns: 1fr;
+  }
+
+  th:nth-child(3),
+  td:nth-child(3) {
+    display: none;
+  }
+}
